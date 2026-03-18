@@ -1,0 +1,77 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin-top: 100px;
+}
+
+
+.quadrado {
+    position: relative;
+    width: 600px;
+    height: 900px;
+    background-color: rgb(190, 11, 11);
+    border: 2px solid black;
+    border-radius: 10px;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+/* Isso vai direto no botão real */
+.button-increase button,
+.button-increase a,
+button {
+    width: 200px !important;
+    /* Faz o botão ocupar todo o quadrado amarelo */
+    height: 100px !important;
+    /* Faz o botão ocupar toda a altura amarela */
+    font-size: 20px;
+    /* Aumenta o texto */
+    cursor: pointer;
+    background-color: rgb(207, 207, 207);
+    /* Cor do botão (mude para a que quiser) */
+    color: rgb(0, 0, 0);
+    /* Cor do texto */
+    border: none;
+    border-radius: 8px;
+    /* Deixa as pontas arredondadas */
+    position: static !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: none !important;
+    margin: 0 auto !important;
+    border: 2px solid black;
+   
+
+}
+
+.button-descrease button,
+.button-descrease a {
+    width: 200px !important;
+    /* Faz o botão ocupar todo o quadrado amarelo */
+    height: 100px !important;
+    /* Faz o botão ocupar toda a altura amarela */
+    font-size: 20px;
+    /* Aumenta o texto */
+    cursor: pointer;
+    background-color: rgb(207, 207, 207);
+    /* Cor do botão (mude para a que quiser) */
+    color: rgb(0, 0, 0);
+    /* Cor do texto */
+    border: none;
+    border-radius: 8px;
+    /* Deixa as pontas arredondadas */
+    position: static !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: none !important;
+    margin: 0 auto !important;
+    border: 2px solid black;
+}
